@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>深呼吸健康电台</title>
+    <meta
+      name="description"
+      content="健康播客个人网站：睡眠、营养、运动、情绪管理。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Noto+Serif+SC:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="grain-overlay"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="navbar" id="navbar">
+      <div class="container nav-content">
+        <a href="#" class="logo"><span id="podcastName">深呼吸健康电台</span></a>
+        <nav>
+          <a href="#about">关于</a>
+          <a href="#episodes">节目</a>
+          <a href="#topics">主题</a>
+          <a href="#subscribe">订阅</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text reveal-up">
+            <p class="eyebrow">HEALTH PODCAST</p>
+            <h1 id="heroSlogan">把复杂健康知识，讲成你听得懂的日常习惯</h1>
+            <p class="hero-desc" id="siteDescription"></p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#episodes">立即收听</a>
+              <a class="btn btn-ghost" href="#subscribe">邮件订阅</a>
+            </div>
+            <div class="counter-row">
+              <div class="counter-card">
+                <p class="counter-number" data-counter="128000">0</p>
+                <p>累计听众</p>
+              </div>
+              <div class="counter-card">
+                <p class="counter-number" data-counter="42">0</p>
+                <p>上线节目</p>
+              </div>
+              <div class="counter-card">
+                <p class="counter-number" data-counter="18">0</p>
+                <p>覆盖国家</p>
+              </div>
+            </div>
+          </div>
+
+          <article class="player-card reveal-right" id="tiltCard">
+            <span class="float-tag">NEW EP</span>
+            <p class="episode-label" id="latestEpisode">EP42</p>
+            <h3 id="latestTitle">睡眠修复课：为什么你总在凌晨醒来？</h3>
+            <p id="latestSubtitle">从神经系统与昼夜节律看“浅睡眠陷阱”</p>
+            <div class="player-meta">
+              <span id="latestDuration">34 min</span>
+              <span id="latestDate">2026-04-18</span>
+            </div>
+            <div class="player-progress">
+              <div class="progress-fill"></div>
+            </div>
+            <div class="eq" aria-label="audio equalizer animation">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="marquee">
+        <div class="marquee-track">
+          <span>睡眠优化</span><span>情绪管理</span><span>抗炎饮食</span><span>低压运动</span>
+          <span>肠道健康</span><span>女性健康</span><span>压力恢复</span><span>睡眠优化</span>
+          <span>情绪管理</span><span>抗炎饮食</span><span>低压运动</span><span>肠道健康</span>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container reveal-up">
+          <h2>关于主播</h2>
+          <p class="section-lead">
+            我是 <span id="hostName">邓辉</span>，健康教练与科普创作者。过去 8
+            年，我把复杂医学研究转化成“今天就能做”的健康行动。
+          </p>
+        </div>
+      </section>
+
+      <section class="episodes section" id="episodes">
+        <div class="container">
+          <div class="section-head reveal-up">
+            <h2>精选节目</h2>
+            <p>每期 25-40 分钟，聚焦一个问题，给你可执行答案。</p>
+          </div>
+          <div id="episodeGrid" class="episode-grid"></div>
+        </div>
+      </section>
+
+      <section class="topics section" id="topics">
+        <div class="container">
+          <div class="section-head reveal-up">
+            <h2>主题分类</h2>
+          </div>
+          <div class="topic-grid">
+            <div class="topic-card reveal-up">Sleep Reset</div>
+            <div class="topic-card reveal-up">Nutrition Lab</div>
+            <div class="topic-card reveal-up">Movement Habit</div>
+            <div class="topic-card reveal-up">Mind & Stress</div>
+            <div class="topic-card reveal-up">Women Wellness</div>
+            <div class="topic-card reveal-up">Research Decode</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscribe section" id="subscribe">
+        <div class="container subscribe-wrap reveal-right">
+          <h2>加入健康邮件通讯</h2>
+          <p>每周一封，给你 3 条可执行健康建议 + 1 个研究新知。</p>
+          <form class="subscribe-form" onsubmit="event.preventDefault()">
+            <input type="email" placeholder="输入你的邮箱地址" required />
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>
+          <strong id="footerPodcastName">深呼吸健康电台</strong> by
+          <span id="footerHostName">邓辉</span>
+        </p>
+        <div class="socials">
+          <a id="linkXiaoyuzhou" href="#" target="_blank" rel="noreferrer">小宇宙</a>
+          <a id="linkWeibo" href="#" target="_blank" rel="noreferrer">微博</a>
+          <a id="linkWechat" href="#" target="_blank" rel="noreferrer">微信</a>
+          <a id="linkEmail" href="#">邮箱</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
